@@ -1,0 +1,12 @@
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\AplicacionapirestApplication.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\controller\ProductController.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\dto\CreateProductRequest.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\dto\ProductResponse.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\dto\UpdateProductRequest.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\entity\Product.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\exception\ApiError.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\exception\GlobalExceptionHandler.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\exception\ResourceNotFoundException.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\repository\ProductRepository.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\service\impl\ProductServiceImpl.java
+C:\Users\Udenar_\Documents\chamoy\aplicacionapirest\src\main\java\com\epw\aplicacionapirest\service\ProductService.java

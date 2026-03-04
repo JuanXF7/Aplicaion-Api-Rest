@@ -1,0 +1,12 @@
+com\epw\aplicacionapirest\exception\GlobalExceptionHandler.class
+com\epw\aplicacionapirest\exception\ResourceNotFoundException.class
+com\epw\aplicacionapirest\repository\ProductRepository.class
+com\epw\aplicacionapirest\dto\UpdateProductRequest.class
+com\epw\aplicacionapirest\entity\Product.class
+com\epw\aplicacionapirest\service\ProductService.class
+com\epw\aplicacionapirest\service\impl\ProductServiceImpl.class
+com\epw\aplicacionapirest\dto\CreateProductRequest.class
+com\epw\aplicacionapirest\controller\ProductController.class
+com\epw\aplicacionapirest\exception\ApiError.class
+com\epw\aplicacionapirest\AplicacionapirestApplication.class
+com\epw\aplicacionapirest\dto\ProductResponse.class
